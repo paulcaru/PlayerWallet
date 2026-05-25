@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PlayerWallet.Api/PlayerWallet.Api.csproj" />
+    <Project Path="src/PlayerWallet.AppHost/PlayerWallet.AppHost.csproj" />
+    <Project Path="src/PlayerWallet.Application/PlayerWallet.Application.csproj" />
+    <Project Path="src/PlayerWallet.Domain/PlayerWallet.Domain.csproj" />
+    <Project Path="src/PlayerWallet.Grains/PlayerWallet.Grains.csproj" />
+    <Project Path="src/PlayerWallet.Infrastructure/PlayerWallet.Infrastructure.csproj" />
+    <Project Path="src/PlayerWallet.Migrator/PlayerWallet.Migrator.csproj" />
+    <Project Path="src/PlayerWallet.ServiceDefaults/PlayerWallet.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PlayerWallet.Benchmarks/PlayerWallet.Benchmarks.csproj" />
+    <Project Path="tests/PlayerWallet.ComponentTests/PlayerWallet.ComponentTests.csproj" />
+  </Folder>
+</Solution>
